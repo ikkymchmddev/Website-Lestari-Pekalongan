@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Lilin Aromaterapi Jelantah Batik">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F1E6"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="32%" r="28%">
+      <stop offset="0%" stop-color="#FDE68A" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EFE7D6"/>
+      <stop offset="48%" stop-color="#FAF6EC"/>
+      <stop offset="100%" stop-color="#D7CCB6"/>
+    </linearGradient>
+    <linearGradient id="cupDark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14532D"/>
+      <stop offset="55%" stop-color="#166534"/>
+      <stop offset="100%" stop-color="#0D3B20"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="488" rx="285" ry="38" fill="#C9BCA4" opacity="0.55"/>
+  <rect x="0" y="470" width="800" height="130" fill="#DCD1BC" opacity="0.65"/>
+  <!-- Botanical pandan leaves -->
+  <path d="M180 460 C130 350, 145 210, 215 140 C205 245, 220 355, 255 455 Z" fill="#1E6B3E" opacity="0.92"/>
+  <path d="M205 462 C185 370, 200 265, 260 198 C242 285, 248 380, 272 458 Z" fill="#2D8A53" opacity="0.88"/>
+  <!-- Back green candle -->
+  <rect x="445" y="305" width="150" height="152" rx="18" fill="url(#cupDark)"/>
+  <ellipse cx="520" cy="305" rx="75" ry="20" fill="#F4ECDA"/>
+  <ellipse cx="520" cy="305" rx="64" ry="14" fill="#E8D7B2"/>
+  <line x1="520" y1="302" x2="520" y2="278" stroke="#451A03" stroke-width="4" stroke-linecap="round"/>
+  <path d="M520 242 C532 260, 535 276, 520 282 C505 276, 508 260, 520 242 Z" fill="#F59E0B"/>
+  <path d="M520 255 C526 266, 527 274, 520 278 C513 274, 514 266, 520 255 Z" fill="#FEF3C7"/>
+  <!-- Main cream ceramic candle -->
+  <circle cx="370" cy="245" r="145" fill="url(#glow)"/>
+  <rect x="278" y="318" width="184" height="158" rx="22" fill="url(#cup)"/>
+  <!-- Batik kawung band -->
+  <g fill="#B45309" opacity="0.72">
+    <circle cx="315" cy="405" r="10"/><circle cx="335" cy="405" r="10"/>
+    <circle cx="355" cy="405" r="10"/><circle cx="375" cy="405" r="10"/>
+    <circle cx="395" cy="405" r="10"/><circle cx="415" cy="405" r="10"/>
+    <circle cx="435" cy="405" r="10"/>
+  </g>
+  <g fill="#FAF6EC">
+    <circle cx="325" cy="405" r="4"/><circle cx="345" cy="405" r="4"/>
+    <circle cx="365" cy="405" r="4"/><circle cx="385" cy="405" r="4"/>
+    <circle cx="405" cy="405" r="4"/><circle cx="425" cy="405" r="4"/>
+  </g>
+  <ellipse cx="370" cy="318" rx="92" ry="24" fill="#FCF9F2"/>
+  <ellipse cx="370" cy="318" rx="79" ry="17" fill="#EBDAB6"/>
+  <line x1="370" y1="315" x2="370" y2="285" stroke="#451A03" stroke-width="5" stroke-linecap="round"/>
+  <path d="M370 232 C389 258, 392 280, 370 290 C348 280, 351 258, 370 232 Z" fill="#F59E0B"/>
+  <path d="M370 250 C379 266, 381 278, 370 284 C359 278, 361 266, 370 250 Z" fill="#FEF9C3"/>
+  <!-- Cinnamon sticks -->
+  <rect x="495" y="458" width="128" height="16" rx="8" transform="rotate(-8 495 458)" fill="#92400E"/>
+  <rect x="510" y="472" width="118" height="15" rx="7.5" transform="rotate(6 510 472)" fill="#78350F"/>
+  <!-- Clove buds -->
+  <circle cx="250" cy="482" r="7" fill="#451A03"/>
+  <circle cx="272" cy="492" r="6" fill="#5B2406"/>
+  <circle cx="235" cy="496" r="5" fill="#451A03"/>
+</svg>

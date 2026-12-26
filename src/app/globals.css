@@ -1,0 +1,77 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: var(--bg-canvas);
+  --color-surface: var(--bg-surface);
+  --color-surface-muted: var(--bg-surface-muted);
+  --color-ink: var(--text-ink);
+  --color-ink-muted: var(--text-ink-muted);
+  --color-line: var(--border-line);
+  --color-brand: var(--accent-brand);
+  --color-brand-hover: var(--accent-brand-hover);
+  --color-brand-soft: var(--accent-brand-soft);
+  --color-soga: var(--accent-soga);
+}
+
+:root {
+  --bg-canvas: #f7f5f0;
+  --bg-surface: #ffffff;
+  --bg-surface-muted: #efeae0;
+  --text-ink: #14221a;
+  --text-ink-muted: #526358;
+  --border-line: #e2dcd0;
+  --accent-brand: #155e3b;
+  --accent-brand-hover: #0f472c;
+  --accent-brand-soft: #e6f3ec;
+  --accent-soga: #b45309;
+}
+
+.dark {
+  --bg-canvas: #0c1410;
+  --bg-surface: #131f19;
+  --bg-surface-muted: #1b2b23;
+  --text-ink: #eef4ef;
+  --text-ink-muted: #9eb3a6;
+  --border-line: #23382d;
+  --accent-brand: #34d399;
+  --accent-brand-hover: #6ee7b7;
+  --accent-brand-soft: #103224;
+  --accent-soga: #f59e0b;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-ink);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Halus, motif geometris titik batik kawung ringan untuk latar aksen */
+.pattern-kawung-subtle {
+  background-image: radial-gradient(color-mix(in srgb, var(--accent-brand) 12%, transparent) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Scrollbar ramping */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--text-ink-muted) 35%, transparent);
+  border-radius: 999px;
+}

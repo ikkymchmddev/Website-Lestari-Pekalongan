@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Kompos Padat Organik Subur">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F1F5EC"/>
+      <stop offset="100%" stop-color="#DDE7D3"/>
+    </linearGradient>
+    <linearGradient id="kraft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B99364"/>
+      <stop offset="45%" stop-color="#D4B083"/>
+      <stop offset="100%" stop-color="#A67E4F"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A3423"/>
+      <stop offset="100%" stop-color="#2B1D12"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="0" y="468" width="800" height="132" fill="#CCD8C0" opacity="0.72"/>
+  <ellipse cx="400" cy="482" rx="300" ry="34" fill="#9BB08D" opacity="0.4"/>
+  <!-- Kraft compost bag -->
+  <path d="M235 160 L455 160 L480 468 L210 468 Z" fill="url(#kraft)"/>
+  <path d="M242 160 L448 160 L442 200 L248 200 Z" fill="#9B7244"/>
+  <rect x="265" y="255" width="160" height="138" rx="14" fill="#FAF7F0" opacity="0.95"/>
+  <circle cx="345" cy="304" r="24" fill="#166534"/>
+  <path d="M345 316 C332 308, 330 292, 345 286 C360 292, 358 308, 345 316 Z" fill="#86EFAC"/>
+  <rect x="295" y="344" width="100" height="10" rx="5" fill="#14532D"/>
+  <rect x="312" y="364" width="66" height="8" rx="4" fill="#B45309" opacity="0.75"/>
+  <!-- Soil mound -->
+  <path d="M405 478 C435 410, 565 405, 620 478 Z" fill="url(#soil)"/>
+  <circle cx="465" cy="462" r="5" fill="#1C120A"/>
+  <circle cx="515" cy="442" r="6" fill="#6B4C35"/>
+  <circle cx="555" cy="466" r="4" fill="#1C120A"/>
+  <!-- Recycled glass jar with sprout -->
+  <rect x="520" y="328" width="128" height="142" rx="22" fill="#E6F4F1" opacity="0.78" stroke="#99BDBA" stroke-width="4"/>
+  <path d="M524 388 L644 388 L644 446 C644 459, 634 466, 622 466 L546 466 C534 466, 524 459, 524 446 Z" fill="url(#soil)"/>
+  <rect x="542" y="312" width="84" height="20" rx="8" fill="#B9D2CE"/>
+  <!-- Thriving sprout -->
+  <path d="M584 390 C584 320, 584 260, 584 218" stroke="#166534" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M584 252 C530 232, 512 182, 540 162 C572 172, 586 212, 584 252 Z" fill="#15803D"/>
+  <path d="M584 236 C638 214, 658 164, 630 144 C598 156, 582 198, 584 236 Z" fill="#22C55E"/>
+  <path d="M584 294 C548 286, 526 262, 536 244 C562 248, 578 270, 584 294 Z" fill="#166534"/>
+  <!-- Wooden scoop -->
+  <rect x="132" y="458" width="90" height="14" rx="7" transform="rotate(-18 132 458)" fill="#A16207"/>
+  <ellipse cx="228" cy="436" rx="28" ry="18" transform="rotate(-18 228 436)" fill="#CA8A04"/>
+</svg>

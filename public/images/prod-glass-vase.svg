@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vas Bunga Botol Kaca Lukis Motif Kawung">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#E4E9E3"/>
+    </linearGradient>
+    <linearGradient id="vase1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14532D"/>
+      <stop offset="45%" stop-color="#1F6F42"/>
+      <stop offset="100%" stop-color="#0F3D21"/>
+    </linearGradient>
+    <linearGradient id="vase2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E5D5BA"/>
+      <stop offset="48%" stop-color="#F5EBDA"/>
+      <stop offset="100%" stop-color="#CDB796"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect x="0" y="468" width="800" height="132" fill="#D6C3A5" opacity="0.65"/>
+  <ellipse cx="400" cy="482" rx="260" ry="30" fill="#A69374" opacity="0.4"/>
+  <!-- Eucalyptus stems -->
+  <path d="M325 220 C310 160, 265 105, 225 78" stroke="#4D7C5F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M335 220 C350 140, 385 95, 420 62" stroke="#4D7C5F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M495 255 C515 190, 560 135, 608 106" stroke="#5A876A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <g fill="#7FA98B">
+    <ellipse cx="268" cy="118" rx="22" ry="14" transform="rotate(-30 268 118)"/>
+    <ellipse cx="294" cy="152" rx="20" ry="13" transform="rotate(24 294 152)"/>
+    <ellipse cx="235" cy="92" rx="18" ry="11" transform="rotate(-12 235 92)"/>
+    <ellipse cx="378" cy="116" rx="23" ry="14" transform="rotate(28 378 116)"/>
+    <ellipse cx="362" cy="160" rx="20" ry="13" transform="rotate(-24 362 160)"/>
+    <ellipse cx="412" cy="78" rx="18" ry="11" transform="rotate(14 412 78)"/>
+    <ellipse cx="556" cy="148" rx="22" ry="13" transform="rotate(26 556 148)"/>
+    <ellipse cx="536" cy="192" rx="20" ry="12" transform="rotate(-25 536 192)"/>
+    <ellipse cx="595" cy="118" rx="16" ry="10" transform="rotate(12 595 118)"/>
+  </g>
+  <!-- Tall green bottle vase -->
+  <path d="M300 218 L360 218 L360 278 C394 300, 405 330, 405 362 L405 458 C405 470, 395 478, 383 478 L277 478 C265 478, 255 470, 255 458 L255 362 C255 330, 266 300, 300 278 Z" fill="url(#vase1)"/>
+  <!-- Hand-painted Kawung batik band on green vase -->
+  <g fill="#F4E6C9" opacity="0.9">
+    <ellipse cx="290" cy="390" rx="12" ry="20"/><ellipse cx="290" cy="390" rx="20" ry="12"/>
+    <ellipse cx="330" cy="390" rx="12" ry="20"/><ellipse cx="330" cy="390" rx="20" ry="12"/>
+    <ellipse cx="370" cy="390" rx="12" ry="20"/><ellipse cx="370" cy="390" rx="20" ry="12"/>
+  </g>
+  <g fill="#B45309">
+    <circle cx="290" cy="390" r="6"/><circle cx="330" cy="390" r="6"/><circle cx="370" cy="390" r="6"/>
+  </g>
+  <!-- Cream companion bottle vase -->
+  <path d="M468 258 L522 258 L522 308 C550 326, 560 352, 560 380 L560 458 C560 470, 550 478, 538 478 L452 478 C440 478, 430 470, 430 458 L430 380 C430 352, 440 326, 468 308 Z" fill="url(#vase2)"/>
+  <g fill="#B45309" opacity="0.82">
+    <ellipse cx="465" cy="406" rx="9" ry="15"/><ellipse cx="465" cy="406" rx="15" ry="9"/>
+    <ellipse cx="495" cy="406" rx="9" ry="15"/><ellipse cx="495" cy="406" rx="15" ry="9"/>
+    <ellipse cx="525" cy="406" rx="9" ry="15"/><ellipse cx="525" cy="406" rx="15" ry="9"/>
+  </g>
+  <g fill="#166534">
+    <circle cx="465" cy="406" r="4"/><circle cx="495" cy="406" r="4"/><circle cx="525" cy="406" r="4"/>
+  </g>
+  <rect x="294" y="210" width="72" height="14" rx="6" fill="#0F3D21"/>
+  <rect x="462" y="250" width="66" height="12" rx="6" fill="#C4AD8A"/>
+</svg>
